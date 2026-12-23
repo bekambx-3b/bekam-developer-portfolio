@@ -2,6 +2,7 @@ import Home from "./components/home/Home"
 import NavBar from "./components/navbar/NavBar"
 import {useState} from 'react'
 import Contacts from "./sections/contacts/Contacts"
+import About from "./sections/about/About"
 function App() {
 
 const [isDark,setIsDark]=useState(false)
@@ -13,6 +14,7 @@ return (
     <NavBar isDark={isDark} toggleTheme={toggleTheme}/>
     <Home/>
     <Contacts/>
+    <About/>
 
     </div>
   )
