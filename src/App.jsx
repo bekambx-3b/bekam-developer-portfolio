@@ -3,6 +3,7 @@ import NavBar from "./components/navbar/NavBar"
 import {useState} from 'react'
 import Contacts from "./sections/contacts/Contacts"
 import About from "./sections/about/About"
+import Footer from "./components/footer/Footer"
 function App() {
 
 const [isDark,setIsDark]=useState(false)
@@ -15,7 +16,7 @@ return (
     <Home/>
     <Contacts/>
     <About/>
-
+   <Footer/>
     </div>
   )
 }
