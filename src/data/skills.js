@@ -40,7 +40,7 @@ export const skillCategories = [
   {
     id: 2,
     title: "Backend Development",
-    description: "Developing APIs and server-side applications.",
+    description: "Developing APIs and server-side applications using these stacks.",
     skills: [
       { name: "Node.js", icon: FaNodeJs, color: "#339933" },
       { name: "Express.js", icon: SiExpress, color: "#444444" },

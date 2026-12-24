@@ -1,36 +1,123 @@
-import brandImage from '../../assets/brandImage/brandImage.jpg'
-import {Sun,Moon} from 'lucide-react'
-function NavBar({isDark,toggleTheme}) {
+
+import { useState } from "react";
+import brandImage from "../../assets/brandImage/brandImage.jpg";
+import {
+  Sun,
+  Moon,
+  Menu,
+  X,
+} from "lucide-react";
+
+function NavBar({ isDark, toggleTheme }) {
+  const [menuOpen, setMenuOpen] = useState(false);
+
+  const navLinks = [
+    { name: "Home", href: "#home" },
+    { name: "Projects", href: "#projects" },
+    { name: "About", href: "#about" },
+    { name: "Contacts", href: "#contacts" },
+    { name: "Skills", href: "#skills" },
+  ];
 
   return (
-    <div className='text-center w-full flex sticky  justify-between top-0 pr-2 backdrop-blur-md   items-center  bg-slate-800 my-3 text-white capitalize font-serif p-2 bounded-xl '>
-{/* the branding image section */}
-<div className='text-center flex items-center flex-col '>
-    {/* The Brand Icon  */}
-    <div><img src={brandImage} className='text-sm w-10' alt="This is my Brand Image on the first" /></div>
-    <div className='text-sm'><p className='text-yellow-500 text-lg'>Dev Bekam B.</p>
-</div>
-</div>
-{/* The Sections */}
-<div>
-    {/* the NavBar Sections example about ,contacts ... */}
-    <ul className='text-center flex gap-4'>
-        <a href="" className='text-lg hover:underline  hover:scale-102  cursor-pointer'>Home</a>
-        <a href=""  className='text-lg hover:underline  hover:scale-102  cursor-pointer'>Projects</a>
-        <a href=""  className='text-lg hover:underline  hover:scale-102  cursor-pointer'>About</a>
-        <a href=""  className='text-lg hover:underline  hover:scale-102  cursor-pointer'>Contacts</a>
-        <a href=""  className='text-lg hover:underline  hover:scale-102  cursor-pointer'>Skills</a>
-    </ul>
-</div>
-{/* the #3 section the Hire me section */}
-<div className='text-center flex gap-2 '>
-    {/* Hire me section */}
-    <button className='text-center rounded-xl bg-blue-800 text-white font-bold p-1 text-red-600  border-2 border-blue-800 cursor-pointer scale-102 hover:underline gap-2 flex text-lg'>Hire Me</button>
-   <button className='text-center text-4xl r-4 sticky top-4  cursor-pointer' onClick={toggleTheme}>{isDark?  <Sun className='text-center font-bold text-yellow-600 text-4xl hover:scale-102 '/>:<Moon className='text-center  text-4xl hover:scale-102 font-bold text-yellow-600 fill-yellow-600'/>}</button>
-</div>
+    <nav className="
+      sticky top-0 z-50 w-full
+      bg-slate-800 px-4 py-3
+      font-serif text-white
+      shadow-md backdrop-blur-md
+    ">
 
-</div>
-  )
+      {/* Main Navbar */}
+      <div className="flex items-center justify-between">
+
+        {/* Branding */}
+        <div className="flex items-center gap-2">
+          <img
+            src={brandImage}
+            className="h-10 w-10 rounded-full object-cover"
+            alt="Bekam brand"
+          />
+
+          <p className="text-lg font-semibold text-yellow-500">
+            Dev Bekam B.
+          </p>
+        </div>
+
+        {/* Desktop Navigation */}
+        <ul className="hidden items-center gap-6 md:flex">
+          {navLinks.map((link) => (
+            <li key={link.name}>
+              <a
+                href={link.href}
+                className="transition-colors hover:text-yellow-400"
+              >
+                {link.name}
+              </a>
+            </li>
+          ))}
+        </ul>
+
+        {/* Actions */}
+        <div className="flex items-center gap-2">
+
+          {/* Theme Toggle */}
+          <button
+            onClick={toggleTheme}
+            className="rounded-lg p-2 transition hover:bg-slate-700"
+            aria-label="Toggle theme"
+          >
+            {isDark ? (
+              <Sun className="text-yellow-400" size={23} />
+            ) : (
+              <Moon className="text-yellow-400" size={23} />
+            )}
+          </button>
+
+          {/* Mobile Menu Button */}
+          <button
+            onClick={() => setMenuOpen(!menuOpen)}
+            className="rounded-lg p-2 transition hover:bg-slate-700 md:hidden"
+            aria-label={menuOpen ? "Close menu" : "Open menu"}
+            aria-expanded={menuOpen}
+          >
+            {menuOpen ? (
+              <X size={26} />
+            ) : (
+              <Menu size={26} />
+            )}
+          </button>
+
+        </div>
+
+      </div>
+
+      {/* Mobile Navigation Menu */}
+      {menuOpen && (
+        <div className="
+          mt-4 flex flex-col gap-3
+          border-t border-slate-600
+          py-4 md:hidden
+        ">
+          {navLinks.map((link) => (
+            <a
+              key={link.name}
+              href={link.href}
+              onClick={() => setMenuOpen(false)}
+              className="
+                rounded-lg px-4 py-2
+                transition-colors
+                hover:bg-slate-700
+                hover:text-yellow-400
+              "
+            >
+              {link.name}
+            </a>
+          ))}
+        </div>
+      )}
+
+    </nav>
+  );
 }
 
-export default NavBar
+export default NavBar;
