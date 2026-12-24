@@ -5,7 +5,7 @@ import Contacts from "./sections/contacts/Contacts"
 import About from "./sections/about/About"
 import Skills from "./sections/skills/Skills"
 import Projects from "./sections/projects/Projects"
-// import Footer from "./components/footer/Footer"
+import Footer from "./components/footer/Footer"
 function App() {
 
 const [isDark,setIsDark]=useState(false)
@@ -20,7 +20,7 @@ return (
     <About/>
     <Skills/>
     <Projects/>
-   {/* <Footer/> */}
+     <Footer/>
     </div>
   )
 }

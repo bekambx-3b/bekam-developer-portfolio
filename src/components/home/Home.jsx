@@ -7,7 +7,7 @@ import { Typewriter } from 'react-simple-typewriter'
 
 function Home() {
   return (
-    <section id='home' className='flex flex-col flex-nowrap w-full overflow-hidden'>
+    <section id='home' className='flex flex-col flex-nowrap w-full overflow-hidden scroll-mt-24'>
 
       {/* Introduction and Profile */}
       <div className='flex flex-col md:flex-row w-full items-center gap-8 md:gap-6 px-5 py-8 md:px-8 lg:px-12 lg:py-12 justify-around'>

@@ -6,7 +6,7 @@ import { skillCategories } from "../../data/skills";
 function Skills() {
   return (
     <section
-      id="skills"className="py-24 font-serif px-5 sm:px-8 lg:px-16"
+      id="skills"className="py-24 font-serif px-5 scroll-mt-24 sm:px-8 lg:px-16"
     >
       <div className="max-w-7xl mx-auto">
 
