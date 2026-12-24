@@ -95,6 +95,7 @@ This portfolio is deployed using Vercel.
 
 - GitHub: https://github.com/bekambx-3b
 - LinkedIn: https://www.linkedin.com/in/bekam-3bx/
+- Portfolio: https://bekambayizar-dev-portfolio.vercel.app/
 
 ## Project Status
 
