@@ -96,8 +96,8 @@ function Home({ isDark }) {
 
         {/* Download CV */}
         <a
-          href="/bekam-bayizar-cv.pdf"
-          download="bekam-bayizar-cv.pdf"
+          href="/Bekam_Bayizar_CV.pdf"
+  download="Bekam_Bayizar_CV.pdf"
           className="flex w-full items-center justify-center gap-2 rounded-xl border-2 border-yellow-600 bg-yellow-400 p-3 text-lg font-bold capitalize text-slate-900 shadow-md transition-transform duration-300 hover:scale-105 sm:w-auto sm:p-4 sm:text-xl"
         >
           <Download size={22} />

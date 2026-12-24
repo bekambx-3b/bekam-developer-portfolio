@@ -1,54 +1,50 @@
-# Bekam Bayizar — Developer Portfolio
+# Bekam Bayizar | Developer Portfolio
 
-Welcome to my personal developer portfolio.
+A modern, responsive personal portfolio showcasing my journey as a software developer, technical skills, selected projects, and professional experience.
 
-I'm a Software Engineering student and MERN Stack Developer passionate about building useful digital products, solving real-world problems, and exploring modern technologies.
+## About Me
 
-This portfolio is where I showcase my technical skills, projects, experience, and professional journey.
+Hello! I'm Bekam Bayizar, a Software Engineering student and MERN Stack Developer passionate about building practical, scalable, and user-friendly web applications.
 
-## About the Project
+I enjoy solving real-world problems through technology, developing full-stack applications, and continuously expanding my knowledge of modern software development.
 
-This is my personal portfolio website, built to present my work, introduce my background, and make it easier for people and potential collaborators to connect with me.
+## Portfolio Features
 
-The project is being developed with a focus on:
-
-- Clean and maintainable code.
-- Responsive user interfaces.
-- Reusable React components.
-- Modern and accessible design.
-- Smooth user interactions.
+- Modern and responsive user interface
+- Animated hero section and interactive elements
+- Professional introduction and developer profile
+- Categorized technical skills
+- Selected projects with descriptions and links
+- Downloadable CV
+- Contact section with social links
+- Responsive design for desktop, tablet, and mobile
 
 ## Tech Stack
 
-| Technology | Purpose |
-|---|---|
-| React.js | Building the user interface |
-| Vite | Development environment and build tool |
-| Tailwind CSS | Styling and responsive layouts |
-| Lucide React | Interface icons |
-| JavaScript | Application logic |
+- React
+- Vite
+- JavaScript
+- Tailwind CSS
+- Motion
+- Lucide React
+- Git and GitHub
+- Vercel
 
 ## Project Structure
 
 ```text
 src/
-├── components/
-│   ├── home/
-│   └── navbar/
-│
-├── sections/
-│   └── contacts/
-│
 ├── assets/
-│
+├── components/
+├── data/
+├── sections/
 ├── App.jsx
 ├── main.jsx
 └── index.css
 
 public/
-README.md
-.gitignore
-package.json
+├── images/
+└── Bekam-CV.pdf
 ```
 
 ## Getting Started
@@ -56,7 +52,7 @@ package.json
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone YOUR_GITHUB_REPOSITORY_URL
 ```
 
 Navigate into the project:
@@ -77,36 +73,35 @@ Start the development server:
 npm run dev
 ```
 
-## Current Development Progress
+Build for production:
 
-- [x] Project initialization with Vite.
-- [x] React application setup.
-- [x] Navigation bar.
-- [x] Home section.
-- [x] Contact information section.
-- [ ] Responsive design refinement.
-- [ ] Projects showcase.
-- [ ] Skills section.
-- [ ] Experience and education section.
-- [ ] Functional contact form.
-- [ ] Final deployment.
+```bash
+npm run build
+```
 
-## Future Improvements
+Preview the production build:
 
-- Add interactive animations.
-- Improve accessibility.
-- Integrate a functional contact form.
-- Optimize performance.
-- Deploy the portfolio.
+```bash
+npm run preview
+```
+
+## Deployment
+
+This portfolio is deployed using Vercel.
+
+**Live Portfolio:** YOUR_LIVE_PORTFOLIO_URL
 
 ## Connect With Me
 
 - GitHub: https://github.com/bekambx-3b
 - LinkedIn: https://www.linkedin.com/in/bekam-3bx/
-- Telegram: https://t.me/BekamBa
+
+## Project Status
+
+Completed — Version 1.0
+
+This portfolio is an ongoing project that will evolve as I continue learning, building, and growing as a software developer.
 
 ---
 
-**Built by Bekam Bayizar**
-
-*Learning, building, and improving through software engineering.*
+Built with dedication by **Bekam Bayizar**.
