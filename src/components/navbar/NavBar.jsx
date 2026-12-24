@@ -13,10 +13,11 @@ function NavBar({ isDark, toggleTheme }) {
 
   const navLinks = [
     { name: "Home", href: "#home" },
-    { name: "Projects", href: "#projects" },
     { name: "About", href: "#about" },
-    { name: "Contacts", href: "#contacts" },
     { name: "Skills", href: "#skills" },
+     { name: "Projects", href: "#projects" },
+    { name: "Contacts", href: "#contacts" },
+    
   ];
 
   return (

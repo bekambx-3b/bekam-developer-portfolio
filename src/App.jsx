@@ -15,11 +15,11 @@ const toggleTheme=()=>{
 return (
     <div className={isDark? "bg-slate-900 flex flex-col flex-nowrap min-h-screen text-white":"bg-white min-h-screen flex flex-col flex-nowrap text-slate-900"}>
     <NavBar isDark={isDark} toggleTheme={toggleTheme}/>
-    <Home/>
-    <Contacts/>
-    <About/>
-    <Skills/>
+    <Home isDark={isDark} />
+    <About isDark={isDark} />
+    <Skills isDark={isDark} />
     <Projects isDark={isDark} />
+    <Contacts isDark={isDark} />
     <Footer/>
     </div>
   )

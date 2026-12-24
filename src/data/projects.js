@@ -3,6 +3,7 @@ import edubridgeImage from "../assets/projects/edubrifge-learning-platform.png";
 import edilmakeup from "../assets/projects/edil-makeup.png";
 import wachemoImage from "../assets/projects/wachemo-registeration-form.png";
 import bekamdevvlog from "../assets/projects/bekam-dev-log.png";
+import pytrackexpense from "../assets/projects/pytrack-Expense.png";
 
 export const projects = [
 
@@ -115,7 +116,7 @@ export const projects = [
     description:
       "A command-line Python application for recording, managing, and analyzing daily expenses using CSV file storage.",
 
-    image: "",
+    image:pytrackexpense,
 
     technologies: [
       "Python"
