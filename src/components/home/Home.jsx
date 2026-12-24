@@ -80,15 +80,12 @@ function Home() {
         </div>
 
         {/* Contact Button */}
-        <div className='w-full sm:w-auto'>
+        <div className='w-full  sm:w-auto'>
 
 {/* THis is contact link ነዉ */}
           <a
    href="#contacts"
-   className="text-center bg-yellow-400 rounded-xl
-  hover:scale-105 transition-transform p-3
-   font-bold cursor-pointer border-2
-  border-yellow-600 flex items-center gap-2"
+   className='w-full sm:w-auto justify-center text-center bg-yellow-400 rounded-xl hover:scale-105 transition-transform p-3 sm:p-4 text-xl sm:text-2xl lg:text-3xl capitalize font-bold font-serif cursor-pointer border-2 border-yellow-600 flex items-center gap-2'
   >
   <Contact size={25} />
   Contact Me

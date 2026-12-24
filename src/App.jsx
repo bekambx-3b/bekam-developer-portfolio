@@ -19,8 +19,8 @@ return (
     <Contacts/>
     <About/>
     <Skills/>
-    <Projects/>
-     <Footer/>
+    <Projects isDark={isDark} />
+    <Footer/>
     </div>
   )
 }
